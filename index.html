@@ -112,6 +112,7 @@ h1 {
   font-size: 13px; color: #777; flex-wrap: wrap;
 }
 .event-line { color: #FF8F4F; font-size: 15px; margin: -12px 0 24px; }
+[hidden] { display: none !important; }
 .android-note { text-align: center; margin-top: 18px; color: #9a9a9a; font-size: 14px; }
 .android-note a { color: #FF8F4F; }
 
@@ -185,7 +186,7 @@ section { padding: 80px 0; border-top: 1px solid rgba(255, 255, 255, 0.04); }
 
 /* ========= COMPARISON TABLE ========= */
 .compare-wrap { overflow-x: auto; margin-top: 30px; }
-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 600px; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
 th, td { text-align: left; padding: 16px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
 th { background: #161616; font-weight: 700; font-size: 14px; color: #bbb; }
 td.us { color: #FF5F1F; font-weight: 700; background: rgba(255, 95, 31, 0.05); }
@@ -342,9 +343,9 @@ footer {
 <!-- ========= HERO ========= -->
 <header class="hero">
   <div class="container hero-inner">
-    <div class="badge" data-phase="pre">14–15 Kasım · Istanbul Card Show 2026 Sonbahar · Lütfi Kırdar Rumeli Salonu</div>
-    <div class="badge" data-phase="post" hidden>Istanbul Card Show 2026 Sonbahar'da masaya gelen herkese teşekkürler.</div>
-    <p class="event-line" data-phase="pre">Kartını getir, kendin tarat. Cumartesi ve Pazar, stanttayız.</p>
+    <div class="badge" data-phase="pre" hidden>14–15 Kasım · Istanbul Card Show 2026 Sonbahar · Lütfi Kırdar Rumeli Salonu</div>
+    <div class="badge" data-phase="post">Istanbul Card Show 2026 Sonbahar'da masaya gelen herkese teşekkürler.</div>
+    <p class="event-line" data-phase="pre" hidden>Kartını getir, kendin tarat. Cumartesi ve Pazar, stanttayız.</p>
     <h1>Kartını tara.<br>Koleksiyonuna ekle.</h1>
     <p class="hero-sub">
       Fusion Vision ile kartını tara, önerilen kart bilgilerini kontrol et ve koleksiyonuna ekle. Pokémon, Magic, Yu-Gi-Oh! ve One Piece. iOS 26 ve üzeri.
@@ -406,7 +407,7 @@ footer {
     <div class="compare-wrap">
       <table>
         <thead>
-          <tr><th>Fusion Vision ne yapar</th><th></th></tr>
+          <tr><th colspan="2">Fusion Vision ne yapar</th></tr>
         </thead>
         <tbody>
           <tr><td>Kart tarama</td><td class="us">Pokémon, Magic: The Gathering, Yu-Gi-Oh!, One Piece</td></tr>
